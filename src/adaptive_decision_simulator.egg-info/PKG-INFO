@@ -1,0 +1,12 @@
+Metadata-Version: 2.1
+Name: adaptive-decision-simulator
+Version: 0.1.0
+Summary: Cohort-level intervention simulator with delayed, noisy outcomes.
+Home-page: UNKNOWN
+License: UNKNOWN
+Platform: UNKNOWN
+Requires-Python: >=3.9
+Provides-Extra: dev
+
+UNKNOWN
+
