@@ -1,0 +1,361 @@
+policy,kind,seed,cum_reward,share_inapp_feature_highlight,action,features,lam,sigma,proxy_value_scale
+random,random,100,26.4136,0.1139,,,,,
+random,random,101,14.4726,0.1222,,,,,
+random,random,102,30.6138,0.1361,,,,,
+random,random,103,31.3165,0.0889,,,,,
+random,random,104,-12.5431,0.1278,,,,,
+random,random,105,41.5923,0.0778,,,,,
+random,random,106,6.7036,0.1083,,,,,
+random,random,107,88.7956,0.0972,,,,,
+random,random,108,20.8742,0.0944,,,,,
+random,random,109,34.1442,0.0917,,,,,
+random,random,110,18.0139,0.1028,,,,,
+random,random,111,-17.0350,0.1278,,,,,
+random,random,112,20.6384,0.1056,,,,,
+random,random,113,29.2261,0.1111,,,,,
+random,random,114,-1.4260,0.0778,,,,,
+random,random,115,37.8307,0.0889,,,,,
+random,random,116,79.1855,0.0694,,,,,
+random,random,117,21.6252,0.1000,,,,,
+random,random,118,-12.9037,0.0583,,,,,
+random,random,119,34.6646,0.0917,,,,,
+random,random,120,42.2994,0.1028,,,,,
+random,random,121,23.1274,0.0944,,,,,
+random,random,122,11.7528,0.0889,,,,,
+random,random,123,33.7995,0.0694,,,,,
+random,random,124,30.0462,0.0833,,,,,
+random,random,125,-0.2190,0.1194,,,,,
+random,random,126,2.1668,0.1056,,,,,
+random,random,127,-9.5301,0.1139,,,,,
+random,random,128,28.6047,0.0917,,,,,
+random,random,129,25.1924,0.0944,,,,,
+greedy_proxy,greedy_proxy,100,-93.9101,0.0000,,,,,
+greedy_proxy,greedy_proxy,101,-101.0066,0.0000,,,,,
+greedy_proxy,greedy_proxy,102,-84.9332,0.0000,,,,,
+greedy_proxy,greedy_proxy,103,-60.4088,0.0000,,,,,
+greedy_proxy,greedy_proxy,104,-127.0343,0.0000,,,,,
+greedy_proxy,greedy_proxy,105,-59.9421,0.0000,,,,,
+greedy_proxy,greedy_proxy,106,-85.5780,0.0000,,,,,
+greedy_proxy,greedy_proxy,107,-22.2396,0.0000,,,,,
+greedy_proxy,greedy_proxy,108,-97.7756,0.0000,,,,,
+greedy_proxy,greedy_proxy,109,-73.3277,0.0000,,,,,
+greedy_proxy,greedy_proxy,110,-89.6110,0.0000,,,,,
+greedy_proxy,greedy_proxy,111,-124.4601,0.0000,,,,,
+greedy_proxy,greedy_proxy,112,-72.1298,0.0000,,,,,
+greedy_proxy,greedy_proxy,113,-78.0080,0.0000,,,,,
+greedy_proxy,greedy_proxy,114,-118.9966,0.0000,,,,,
+greedy_proxy,greedy_proxy,115,-76.9309,0.0000,,,,,
+greedy_proxy,greedy_proxy,116,-23.5007,0.0000,,,,,
+greedy_proxy,greedy_proxy,117,-101.9252,0.0000,,,,,
+greedy_proxy,greedy_proxy,118,-120.2226,0.0000,,,,,
+greedy_proxy,greedy_proxy,119,-44.5936,0.0000,,,,,
+greedy_proxy,greedy_proxy,120,-55.2548,0.0000,,,,,
+greedy_proxy,greedy_proxy,121,-92.7250,0.0000,,,,,
+greedy_proxy,greedy_proxy,122,-89.6012,0.0000,,,,,
+greedy_proxy,greedy_proxy,123,-70.5708,0.0000,,,,,
+greedy_proxy,greedy_proxy,124,-83.6521,0.0000,,,,,
+greedy_proxy,greedy_proxy,125,-106.4150,0.0000,,,,,
+greedy_proxy,greedy_proxy,126,-111.6359,0.0000,,,,,
+greedy_proxy,greedy_proxy,127,-109.7567,0.0000,,,,,
+greedy_proxy,greedy_proxy,128,-69.0226,0.0000,,,,,
+greedy_proxy,greedy_proxy,129,-86.2583,0.0000,,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,100,332.3161,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,101,293.4109,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,102,315.0615,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,103,349.2490,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,104,213.4314,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,105,377.3945,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,106,250.8104,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,107,395.8340,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,108,276.8310,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,109,280.0739,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,110,265.4333,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,111,216.8431,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,112,256.1976,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,113,331.1229,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,114,288.6212,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,115,302.0177,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,116,415.3321,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,117,286.4802,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,118,227.8070,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,119,273.2138,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,120,312.6783,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,121,314.0457,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,122,254.5209,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,123,297.2110,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,124,319.9698,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,125,277.1520,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,126,263.0434,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,127,196.4917,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,128,341.4348,1.0000,inapp_feature_highlight,,,,
+fixed (dev-selected: inapp_feature_highlight),fixed,129,258.3251,1.0000,inapp_feature_highlight,,,,
+naive/base/default,naive,100,40.7907,0.1278,,base,2.0000,0.6000,
+naive/base/default,naive,101,17.2853,0.0917,,base,2.0000,0.6000,
+naive/base/default,naive,102,51.5676,0.2556,,base,2.0000,0.6000,
+naive/base/default,naive,103,43.7668,0.2333,,base,2.0000,0.6000,
+naive/base/default,naive,104,0.5438,0.1917,,base,2.0000,0.6000,
+naive/base/default,naive,105,57.6922,0.1167,,base,2.0000,0.6000,
+naive/base/default,naive,106,13.3347,0.1639,,base,2.0000,0.6000,
+naive/base/default,naive,107,110.6864,0.0972,,base,2.0000,0.6000,
+naive/base/default,naive,108,15.4069,0.1000,,base,2.0000,0.6000,
+naive/base/default,naive,109,43.8008,0.1083,,base,2.0000,0.6000,
+naive/base/default,naive,110,72.3816,0.1000,,base,2.0000,0.6000,
+naive/base/default,naive,111,2.7198,0.2472,,base,2.0000,0.6000,
+naive/base/default,naive,112,35.8210,0.2417,,base,2.0000,0.6000,
+naive/base/default,naive,113,46.9222,0.2528,,base,2.0000,0.6000,
+naive/base/default,naive,114,29.3279,0.1417,,base,2.0000,0.6000,
+naive/base/default,naive,115,42.2810,0.1222,,base,2.0000,0.6000,
+naive/base/default,naive,116,102.8102,0.1611,,base,2.0000,0.6000,
+naive/base/default,naive,117,42.1869,0.1389,,base,2.0000,0.6000,
+naive/base/default,naive,118,8.8892,0.0833,,base,2.0000,0.6000,
+naive/base/default,naive,119,45.1582,0.2972,,base,2.0000,0.6000,
+naive/base/default,naive,120,35.4781,0.0889,,base,2.0000,0.6000,
+naive/base/default,naive,121,40.1044,0.1917,,base,2.0000,0.6000,
+naive/base/default,naive,122,26.2514,0.1333,,base,2.0000,0.6000,
+naive/base/default,naive,123,32.8210,0.1667,,base,2.0000,0.6000,
+naive/base/default,naive,124,40.6083,0.0639,,base,2.0000,0.6000,
+naive/base/default,naive,125,14.7577,0.2778,,base,2.0000,0.6000,
+naive/base/default,naive,126,60.9815,0.0972,,base,2.0000,0.6000,
+naive/base/default,naive,127,-0.9303,0.2361,,base,2.0000,0.6000,
+naive/base/default,naive,128,42.9961,0.1361,,base,2.0000,0.6000,
+naive/base/default,naive,129,52.7109,0.2444,,base,2.0000,0.6000,
+naive/base/tuned,naive,100,27.8364,0.0556,,base,5.0000,0.4000,
+naive/base/tuned,naive,101,16.6199,0.0889,,base,5.0000,0.4000,
+naive/base/tuned,naive,102,61.2783,0.1111,,base,5.0000,0.4000,
+naive/base/tuned,naive,103,50.2592,0.3056,,base,5.0000,0.4000,
+naive/base/tuned,naive,104,-0.5846,0.1833,,base,5.0000,0.4000,
+naive/base/tuned,naive,105,78.4772,0.0333,,base,5.0000,0.4000,
+naive/base/tuned,naive,106,18.9527,0.1917,,base,5.0000,0.4000,
+naive/base/tuned,naive,107,101.1325,0.0694,,base,5.0000,0.4000,
+naive/base/tuned,naive,108,3.4322,0.0806,,base,5.0000,0.4000,
+naive/base/tuned,naive,109,49.8543,0.1056,,base,5.0000,0.4000,
+naive/base/tuned,naive,110,80.8025,0.0917,,base,5.0000,0.4000,
+naive/base/tuned,naive,111,24.2344,0.4194,,base,5.0000,0.4000,
+naive/base/tuned,naive,112,48.7380,0.4083,,base,5.0000,0.4000,
+naive/base/tuned,naive,113,70.4926,0.3056,,base,5.0000,0.4000,
+naive/base/tuned,naive,114,158.8996,0.0222,,base,5.0000,0.4000,
+naive/base/tuned,naive,115,133.9610,0.0444,,base,5.0000,0.4000,
+naive/base/tuned,naive,116,105.7603,0.1667,,base,5.0000,0.4000,
+naive/base/tuned,naive,117,49.0145,0.1833,,base,5.0000,0.4000,
+naive/base/tuned,naive,118,15.4584,0.0722,,base,5.0000,0.4000,
+naive/base/tuned,naive,119,168.7679,0.4222,,base,5.0000,0.4000,
+naive/base/tuned,naive,120,33.3925,0.0778,,base,5.0000,0.4000,
+naive/base/tuned,naive,121,26.7036,0.1194,,base,5.0000,0.4000,
+naive/base/tuned,naive,122,107.3889,0.0917,,base,5.0000,0.4000,
+naive/base/tuned,naive,123,48.3809,0.3417,,base,5.0000,0.4000,
+naive/base/tuned,naive,124,58.6408,0.0361,,base,5.0000,0.4000,
+naive/base/tuned,naive,125,118.9677,0.6556,,base,5.0000,0.4000,
+naive/base/tuned,naive,126,31.8592,0.0611,,base,5.0000,0.4000,
+naive/base/tuned,naive,127,23.6365,0.0750,,base,5.0000,0.4000,
+naive/base/tuned,naive,128,69.5639,0.1000,,base,5.0000,0.4000,
+naive/base/tuned,naive,129,161.4529,0.2750,,base,5.0000,0.4000,
+naive/interactions/default,naive,100,48.1894,0.0528,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,101,26.7353,0.2222,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,102,47.1218,0.2778,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,103,143.2518,0.2694,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,104,-8.1817,0.1194,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,105,73.8879,0.2083,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,106,21.0828,0.2278,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,107,127.0444,0.4028,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,108,34.6110,0.0722,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,109,66.9815,0.1528,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,110,15.4865,0.1417,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,111,-0.0004,0.1472,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,112,38.7844,0.1389,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,113,44.3988,0.1222,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,114,24.0942,0.2250,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,115,58.2506,0.2889,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,116,93.0729,0.2250,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,117,32.8698,0.2333,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,118,8.1696,0.2167,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,119,26.6307,0.0972,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,120,52.8671,0.1000,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,121,30.6880,0.1333,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,122,13.9058,0.1333,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,123,37.8425,0.1167,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,124,28.2990,0.1417,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,125,8.8941,0.1472,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,126,22.7998,0.1472,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,127,-3.9135,0.0944,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,128,36.8124,0.1167,,interactions,2.0000,0.6000,
+naive/interactions/default,naive,129,33.9027,0.2500,,interactions,2.0000,0.6000,
+naive/interactions/tuned,naive,100,38.2065,0.1250,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,101,47.4613,0.3611,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,102,107.5144,0.3750,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,103,80.4604,0.1861,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,104,-2.1845,0.1389,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,105,126.9342,0.1611,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,106,21.5954,0.1778,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,107,141.3128,0.4278,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,108,40.9104,0.0722,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,109,129.0510,0.5472,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,110,20.6230,0.0972,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,111,0.2794,0.1250,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,112,38.6913,0.1556,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,113,45.5426,0.1722,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,114,21.0370,0.1611,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,115,87.7304,0.2333,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,116,41.8218,0.0472,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,117,55.0875,0.1250,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,118,16.8364,0.2500,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,119,21.9034,0.2028,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,120,47.7646,0.0972,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,121,41.3335,0.2583,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,122,24.7866,0.0722,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,123,49.6195,0.1472,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,124,25.7884,0.1333,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,125,10.7946,0.2444,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,126,24.8074,0.1000,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,127,-3.9040,0.1750,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,128,92.3296,0.0778,,interactions,5.0000,0.4000,
+naive/interactions/tuned,naive,129,47.9913,0.4389,,interactions,5.0000,0.4000,
+delay_aware/base/default,delay_aware,100,56.7964,0.2111,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,101,33.4524,0.2861,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,102,48.6041,0.3583,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,103,57.2904,0.3056,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,104,0.4927,0.2389,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,105,81.5448,0.3778,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,106,16.1477,0.2194,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,107,108.3313,0.3556,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,108,30.6658,0.2556,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,109,55.2752,0.2639,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,110,33.9410,0.2611,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,111,-0.3836,0.2333,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,112,39.4573,0.2611,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,113,50.3384,0.2306,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,114,30.6393,0.2500,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,115,69.3230,0.3472,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,116,120.1813,0.4361,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,117,45.5843,0.2500,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,118,8.4545,0.2611,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,119,36.9155,0.1778,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,120,45.3140,0.2333,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,121,31.6873,0.1806,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,122,30.6382,0.2472,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,123,52.2591,0.3222,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,124,34.5078,0.2139,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,125,17.1877,0.2778,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,126,28.0172,0.2861,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,127,2.8298,0.2611,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,128,48.6367,0.3167,,base,2.0000,0.6000,0.2500
+delay_aware/base/default,delay_aware,129,33.9694,0.2222,,base,2.0000,0.6000,0.2500
+delay_aware/base/tuned,delay_aware,100,62.7839,0.2361,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,101,43.3830,0.3417,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,102,105.4212,0.5111,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,103,88.4614,0.4972,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,104,5.5296,0.3028,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,105,176.2590,0.5861,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,106,39.2845,0.4167,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,107,137.3604,0.4639,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,108,38.2266,0.3167,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,109,69.3106,0.3500,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,110,47.8990,0.3528,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,111,5.0646,0.3167,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,112,47.9110,0.3500,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,113,56.3283,0.2583,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,114,44.6310,0.3472,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,115,94.4052,0.5361,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,116,158.8865,0.5861,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,117,49.4876,0.2500,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,118,19.4168,0.3389,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,119,43.0092,0.2250,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,120,56.0659,0.3056,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,121,35.9360,0.2139,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,122,35.6477,0.2889,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,123,58.1164,0.3583,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,124,39.6052,0.2500,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,125,30.6969,0.3972,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,126,41.1273,0.3389,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,127,6.2539,0.2972,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,128,66.4159,0.4889,,base,5.0000,0.4000,0.5000
+delay_aware/base/tuned,delay_aware,129,45.3482,0.3750,,base,5.0000,0.4000,0.5000
+delay_aware/interactions/default,delay_aware,100,45.8482,0.1861,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,101,41.2534,0.1889,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,102,65.7520,0.1944,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,103,53.8307,0.2167,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,104,-0.9002,0.1722,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,105,85.2272,0.2861,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,106,28.4389,0.1167,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,107,114.1729,0.2639,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,108,37.6403,0.2417,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,109,56.7744,0.2000,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,110,29.6792,0.2139,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,111,4.9403,0.1944,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,112,56.6162,0.1694,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,113,60.2198,0.2333,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,114,31.6238,0.2667,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,115,62.5765,0.3472,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,116,109.1764,0.2361,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,117,47.2693,0.1361,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,118,12.0141,0.2472,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,119,62.1100,0.1556,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,120,72.0808,0.1417,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,121,43.5594,0.1556,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,122,29.4531,0.2083,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,123,46.9672,0.1472,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,124,79.7106,0.1528,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,125,23.5839,0.1694,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,126,27.3478,0.2250,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,127,12.2325,0.1889,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,128,48.0480,0.2111,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/default,delay_aware,129,59.9850,0.0889,,interactions,2.0000,0.6000,0.2500
+delay_aware/interactions/tuned,delay_aware,100,65.9532,0.1806,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,101,52.6339,0.2167,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,102,83.1107,0.1417,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,103,69.9595,0.2444,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,104,5.9686,0.1722,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,105,104.0847,0.2972,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,106,41.2409,0.1250,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,107,126.6046,0.3083,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,108,39.5536,0.2861,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,109,63.7751,0.2361,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,110,41.9617,0.2944,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,111,13.1805,0.2583,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,112,73.0714,0.1528,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,113,65.7929,0.3111,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,114,42.8969,0.3333,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,115,69.7820,0.3806,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,116,122.6170,0.2806,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,117,61.5844,0.1194,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,118,19.6577,0.3028,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,119,83.6119,0.1222,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,120,83.1160,0.1333,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,121,59.3863,0.1500,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,122,41.9013,0.1806,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,123,61.2976,0.1194,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,124,104.5468,0.1278,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,125,33.9368,0.1833,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,126,32.8007,0.2167,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,127,18.7793,0.1972,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,128,49.9409,0.2333,,interactions,1.0000,0.4000,0.5000
+delay_aware/interactions/tuned,delay_aware,129,75.1847,0.0778,,interactions,1.0000,0.4000,0.5000
+oracle: best fixed in hindsight,fixed,100,332.3161,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,101,293.4109,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,102,315.0615,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,103,349.2490,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,104,213.4314,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,105,377.3945,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,106,250.8104,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,107,395.8340,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,108,276.8310,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,109,280.0739,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,110,265.4333,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,111,216.8431,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,112,256.1976,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,113,331.1229,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,114,288.6212,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,115,302.0177,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,116,415.3321,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,117,286.4802,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,118,227.8070,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,119,273.2138,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,120,312.6783,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,121,314.0457,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,122,254.5209,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,123,297.2110,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,124,319.9698,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,125,277.1520,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,126,263.0434,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,127,196.4917,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,128,341.4348,1.0000,inapp_feature_highlight,,,,
+oracle: best fixed in hindsight,fixed,129,258.3251,1.0000,inapp_feature_highlight,,,,

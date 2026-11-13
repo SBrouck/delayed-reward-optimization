@@ -42,40 +42,6 @@ def featurize(state: ObservableState, action: Action) -> list[float]:
     return x
 
 
-def featurize_reduced(state: ObservableState, action: Action) -> list[float]:
-    """
-    Feature ablation: remove 2 key context signals to test whether context is actually useful.
-    Removed:
-      - recent_reactivation_rate_7d
-      - fatigue_index
-    """
-    x = [
-        1.0,
-        state.price_sensitive_share,
-        state.recent_engagement_proxy,
-        state.recent_revenue_per_eligible_user_30d,
-        min(1.0, state.days_since_last_intervention / 14.0),
-        state.seasonality_indicator / 6.0,
-    ]
-
-    x += [
-        action.pressure_level / 3.0,
-        action.discount_rate / 0.25,
-        action.direct_cost_per_user,
-        action.fatigue_delta,
-    ]
-
-    ch = action.channel.value
-    x += [
-        1.0 if ch == "none" else 0.0,
-        1.0 if ch == "email" else 0.0,
-        1.0 if ch == "push" else 0.0,
-        1.0 if ch == "in_app" else 0.0,
-        1.0 if ch == "support" else 0.0,
-    ]
-    return x
-
-
 def featurize_interactions(state: ObservableState, action: Action) -> list[float]:
     """
     Richer but still interpretable feature map with explicit interaction terms.

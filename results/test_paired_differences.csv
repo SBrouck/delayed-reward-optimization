@@ -1,0 +1,7 @@
+comparison,mean,ci_lo,ci_hi
+"delay-aware minus naive, base, default",2.632,-2.814,8.077
+"delay-aware minus naive, base, tuned",-6.503,-26.090,13.083
+"delay-aware minus naive, interactions, default",8.755,0.495,17.015
+"delay-aware minus naive, interactions, tuned",12.194,0.642,23.745
+"interactions minus base, naive, tuned",-16.708,-37.896,4.479
+"interactions minus base, delay-aware, tuned",1.989,-7.228,11.205
